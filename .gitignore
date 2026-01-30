@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Test output
+test-frames/
+frames/
+*.jpg
+*.png
+*.webp
+
+# OS files
+.DS_Store
+Thumbs.db
